@@ -1,0 +1,3045 @@
+{
+ "version": "2026-12-17T03:57:50Z",
+ "currency": "IDR",
+ "note": "SAMPLE DATA from the prototype. Prices are placeholders until the restaurant confirms them.",
+ "sub_names": {
+  "Fish": {
+   "en": "Fish",
+   "id": "Ikan",
+   "zh": "鱼类"
+  },
+  "Shellfish & paste": {
+   "en": "Shellfish & paste",
+   "id": "Kerang & pasta seafood",
+   "zh": "贝类与虾滑"
+  },
+  "Fish cake & tofu": {
+   "en": "Fish cake & tofu",
+   "id": "Otak-otak & tahu ikan",
+   "zh": "鱼饼与鱼豆腐"
+  },
+  "Rice & noodles": {
+   "en": "Rice & noodles",
+   "id": "Nasi & mi",
+   "zh": "米饭与面条"
+  },
+  "Dry hotpot noodle": {
+   "en": "Dry hotpot noodle",
+   "id": "Mi hotpot kering",
+   "zh": "干锅火锅面"
+  }
+ },
+ "soups": [
+  {
+   "id": "mala",
+   "zone": "side",
+   "sort": 1,
+   "name": {
+    "en": "Si Chuan Ma La",
+    "id": "Si Chuan Ma La",
+    "zh": "四川麻辣"
+   },
+   "price": 30000,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-mala.webp",
+    "avatar": "img/s/av-mala.webp"
+   }
+  },
+  {
+   "id": "golden",
+   "zone": "side",
+   "sort": 2,
+   "name": {
+    "en": "Golden Beggar Chicken",
+    "id": "Ayam Golden Beggar",
+    "zh": "金牌叫花鸡"
+   },
+   "price": 28000,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-golden.webp",
+    "avatar": "img/s/av-golden.webp"
+   }
+  },
+  {
+   "id": "creamy",
+   "zone": "side",
+   "sort": 3,
+   "name": {
+    "en": "Creamy Chicken Collagen",
+    "id": "Kolagen Ayam Krimi",
+    "zh": "奶白鸡骨汤"
+   },
+   "price": 28000,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-creamy.webp",
+    "avatar": "img/s/av-creamy.webp"
+   }
+  },
+  {
+   "id": "sour",
+   "zone": "side",
+   "sort": 4,
+   "name": {
+    "en": "Gui Zhou Sour",
+    "id": "Asam Gui Zhou",
+    "zh": "贵州酸汤"
+   },
+   "price": 30000,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-sour.webp",
+    "avatar": "img/s/av-sour.webp"
+   }
+  },
+  {
+   "id": "wild",
+   "zone": "side",
+   "sort": 5,
+   "name": {
+    "en": "Wild Mushroom",
+    "id": "Jamur Liar",
+    "zh": "野生菌汤"
+   },
+   "price": 32000,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-wild.webp",
+    "avatar": "img/s/av-wild.webp"
+   }
+  },
+  {
+   "id": "water",
+   "zone": "side",
+   "sort": 6,
+   "name": {
+    "en": "Hot Clean Water",
+    "id": "Air Panas Bersih",
+    "zh": "清水"
+   },
+   "price": 0,
+   "available": true,
+   "img": {
+    "tray": "img/s/tr-water.webp",
+    "avatar": "img/s/av-water.webp"
+   }
+  },
+  {
+   "id": "rendang",
+   "zone": "center",
+   "sort": 7,
+   "name": {
+    "en": "Beef Rendang",
+    "id": "Rendang Sapi",
+    "zh": "仁当牛肉"
+   },
+   "price": 22000,
+   "available": true,
+   "img": {
+    "tray": "img/s/ct-rendang.webp",
+    "avatar": "img/s/av-rendang.webp"
+   }
+  },
+  {
+   "id": "soto",
+   "zone": "center",
+   "sort": 8,
+   "name": {
+    "en": "Chicken Soto",
+    "id": "Soto Ayam",
+    "zh": "梭多鸡汤"
+   },
+   "price": 20000,
+   "available": true,
+   "img": {
+    "tray": "img/s/ct-soto.webp",
+    "avatar": "img/s/av-soto.webp"
+   }
+  },
+  {
+   "id": "sig",
+   "zone": "center",
+   "sort": 9,
+   "name": {
+    "en": "HGL Signature",
+    "id": "HGL Signature",
+    "zh": "HGL招牌汤"
+   },
+   "price": 22000,
+   "available": true,
+   "img": {
+    "tray": "img/s/ct-sig.webp",
+    "avatar": "img/s/av-sig.webp"
+   }
+  },
+  {
+   "id": "cwater",
+   "zone": "center",
+   "sort": 10,
+   "name": {
+    "en": "Hot Clean Water",
+    "id": "Air Panas Bersih",
+    "zh": "清水"
+   },
+   "price": 0,
+   "available": true,
+   "img": {
+    "tray": "img/s/ct-cwater.webp",
+    "avatar": "img/s/av-cwater.webp"
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "special",
+   "group": null,
+   "step": 2,
+   "sort": 1,
+   "name": {
+    "en": "Special Price",
+    "id": "Harga Spesial",
+    "zh": "特价"
+   },
+   "thumb": null,
+   "wallpaper": "img/w/hgl-member-and-soup-wallpaper-background.webp"
+  },
+  {
+   "id": "beef",
+   "group": "prot",
+   "step": 2,
+   "sort": 2,
+   "name": {
+    "en": "Beef",
+    "id": "Daging Sapi",
+    "zh": "牛肉"
+   },
+   "thumb": "img/c/beef.webp",
+   "wallpaper": "img/w/beef-chicken-and-lamb-wallpaper.webp"
+  },
+  {
+   "id": "chicken",
+   "group": "prot",
+   "step": 2,
+   "sort": 3,
+   "name": {
+    "en": "Chicken and Lamb",
+    "id": "Ayam & Domba",
+    "zh": "鸡肉与羊肉"
+   },
+   "thumb": "img/c/chicken.webp",
+   "wallpaper": "img/w/beef-chicken-and-lamb-wallpaper.webp"
+  },
+  {
+   "id": "seafood",
+   "group": "prot",
+   "step": 2,
+   "sort": 4,
+   "name": {
+    "en": "Seafood",
+    "id": "Seafood",
+    "zh": "海鲜"
+   },
+   "thumb": "img/c/seafood.webp",
+   "wallpaper": "img/w/seafood-others-paste-and-fish-wallpaper.webp"
+  },
+  {
+   "id": "meatball",
+   "group": "ball",
+   "step": 3,
+   "sort": 5,
+   "name": {
+    "en": "Meatball",
+    "id": "Bakso",
+    "zh": "丸类"
+   },
+   "thumb": "img/c/meatball.webp",
+   "wallpaper": "img/w/meatball-wallpaper.webp"
+  },
+  {
+   "id": "dumpling",
+   "group": "ball",
+   "step": 3,
+   "sort": 6,
+   "name": {
+    "en": "Dumpling",
+    "id": "Pangsit",
+    "zh": "饺子"
+   },
+   "thumb": "img/c/dumpling.webp",
+   "wallpaper": "img/w/dumpling-wallpaper.webp"
+  },
+  {
+   "id": "veg",
+   "group": "veg",
+   "step": 4,
+   "sort": 7,
+   "name": {
+    "en": "Vegetable",
+    "id": "Sayuran",
+    "zh": "蔬菜"
+   },
+   "thumb": "img/c/veg.webp",
+   "wallpaper": "img/w/vegetable-mushroom-and-tofu-wallpaper.webp"
+  },
+  {
+   "id": "mush",
+   "group": "soy",
+   "step": 3,
+   "sort": 8,
+   "name": {
+    "en": "Mushroom",
+    "id": "Jamur",
+    "zh": "菌菇"
+   },
+   "thumb": "img/c/mush.webp",
+   "wallpaper": "img/w/vegetable-mushroom-and-tofu-wallpaper.webp"
+  },
+  {
+   "id": "tofu",
+   "group": "soy",
+   "step": 3,
+   "sort": 9,
+   "name": {
+    "en": "Tofu",
+    "id": "Tahu",
+    "zh": "豆腐"
+   },
+   "thumb": "img/c/tofu.webp",
+   "wallpaper": "img/w/vegetable-mushroom-and-tofu-wallpaper.webp"
+  },
+  {
+   "id": "carbs",
+   "group": "carb",
+   "step": 5,
+   "sort": 10,
+   "name": {
+    "en": "Carbs",
+    "id": "Mi & Nasi",
+    "zh": "主食"
+   },
+   "thumb": "img/c/carbs.webp",
+   "wallpaper": "img/w/carbs-wallpaper.webp"
+  },
+  {
+   "id": "snack",
+   "group": "side",
+   "step": 5,
+   "sort": 11,
+   "name": {
+    "en": "Snack",
+    "id": "Camilan",
+    "zh": "小吃"
+   },
+   "thumb": "img/c/snack.webp",
+   "wallpaper": "img/w/carbs-wallpaper.webp"
+  },
+  {
+   "id": "dessert",
+   "group": "side",
+   "step": 5,
+   "sort": 12,
+   "name": {
+    "en": "Dessert",
+    "id": "Hidangan Penutup",
+    "zh": "甜点"
+   },
+   "thumb": "img/c/dessert.webp",
+   "wallpaper": "img/w/dessert-wallpaper.webp"
+  },
+  {
+   "id": "drinks",
+   "group": "side",
+   "step": 5,
+   "sort": 13,
+   "name": {
+    "en": "Drinks",
+    "id": "Minuman",
+    "zh": "饮料"
+   },
+   "thumb": "img/c/drinks.webp",
+   "wallpaper": "img/w/drinks-wallpaper.webp"
+  }
+ ],
+ "items": [
+  {
+   "id": "sp1",
+   "pos_code": null,
+   "cat": "special",
+   "sub": null,
+   "name": "US Shortplate Slice",
+   "desc": "Weekday lunch price",
+   "badge": null,
+   "icon": null,
+   "sort": 1,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 52000,
+     "was": null,
+     "img": "img/m/sp1-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 79000,
+     "was": 92000,
+     "img": "img/m/sp1-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "sp2",
+   "pos_code": null,
+   "cat": "special",
+   "sub": null,
+   "name": "AUS Wagyu Topside",
+   "desc": "Weekday lunch price",
+   "badge": null,
+   "icon": null,
+   "sort": 2,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 72000,
+     "was": 88000,
+     "img": "img/m/sp2-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 158000,
+     "was": null,
+     "img": "img/m/sp2-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "wag",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "AUS Wagyu Topside",
+   "desc": "High marble, thin-cut",
+   "badge": "chef",
+   "icon": null,
+   "sort": 3,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 88000,
+     "was": null,
+     "img": "img/m/wag-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 158000,
+     "was": null,
+     "img": "img/m/wag-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "ushort",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "US Shortplate Slice",
+   "desc": "Thin-cut, 3 min cook",
+   "badge": "most",
+   "icon": null,
+   "sort": 4,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 52000,
+     "was": null,
+     "img": "img/m/ushort-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 92000,
+     "was": null,
+     "img": "img/m/ushort-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "miya",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Beef Miyazaki Roll",
+   "desc": null,
+   "badge": "chef",
+   "icon": null,
+   "sort": 5,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 68000,
+     "was": null,
+     "img": "img/m/miya-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 118000,
+     "was": null,
+     "img": "img/m/miya-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "tongue",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Beef Tongue",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 6,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 55000,
+     "was": null,
+     "img": "img/m/tongue-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 98000,
+     "was": null,
+     "img": "img/m/tongue-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "ausbs",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "AUS Beef Slice",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 7,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 85000,
+     "was": null,
+     "img": "img/m/ausbs.webp"
+    }
+   ]
+  },
+  {
+   "id": "chuck",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "AUS Chuck Eye",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 8,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 78000,
+     "was": null,
+     "img": "img/m/chuck.webp"
+    }
+   ]
+  },
+  {
+   "id": "oyster",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "US Oyster Blade",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 9,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 82000,
+     "was": null,
+     "img": "img/m/oyster.webp"
+    }
+   ]
+  },
+  {
+   "id": "bplat",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Beef Platter",
+   "desc": "Mixed slices for sharing",
+   "badge": "most",
+   "icon": null,
+   "sort": 10,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 135000,
+     "was": null,
+     "img": "img/m/bplat.webp"
+    }
+   ]
+  },
+  {
+   "id": "bmar",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Marinated Beef",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 11,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 48000,
+     "was": null,
+     "img": "img/m/bmar.webp"
+    }
+   ]
+  },
+  {
+   "id": "tripe",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Beef Tripe",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 12,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 45000,
+     "was": null,
+     "img": "img/m/tripe.webp"
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Flat Tripe",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 13,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 45000,
+     "was": null,
+     "img": "img/m/flat.webp"
+    }
+   ]
+  },
+  {
+   "id": "lunch",
+   "pos_code": null,
+   "cat": "beef",
+   "sub": null,
+   "name": "Beef Luncheon",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 14,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/lunch.webp"
+    }
+   ]
+  },
+  {
+   "id": "cbreast",
+   "pos_code": null,
+   "cat": "chicken",
+   "sub": null,
+   "name": "Chicken Breast Slice",
+   "desc": null,
+   "badge": null,
+   "icon": "chick",
+   "sort": 15,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 42000,
+     "was": null,
+     "img": null
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 78000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "cthigh",
+   "pos_code": null,
+   "cat": "chicken",
+   "sub": null,
+   "name": "Chicken Thigh Slice",
+   "desc": null,
+   "badge": "most",
+   "icon": "chick",
+   "sort": 16,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 52000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "lamb",
+   "pos_code": null,
+   "cat": "chicken",
+   "sub": null,
+   "name": "Lamb Slice",
+   "desc": null,
+   "badge": "chef",
+   "icon": "lamb",
+   "sort": 17,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 55000,
+     "was": null,
+     "img": null
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 98000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "grouperf",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish",
+   "name": "Grouper Fish Fillet",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 18,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 68000,
+     "was": null,
+     "img": "img/m/grouperf-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 118000,
+     "was": null,
+     "img": "img/m/grouperf-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "grouper",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish",
+   "name": "Grouper Fish",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 19,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 75000,
+     "was": null,
+     "img": "img/m/grouper.webp"
+    }
+   ]
+  },
+  {
+   "id": "basha",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish",
+   "name": "Basha Fillet",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 20,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 45000,
+     "was": null,
+     "img": "img/m/basha-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 78000,
+     "was": null,
+     "img": "img/m/basha-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "marlin",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish",
+   "name": "Marlin",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 21,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 48000,
+     "was": null,
+     "img": "img/m/marlin-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 85000,
+     "was": null,
+     "img": "img/m/marlin-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "ppaste",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Shellfish & paste",
+   "name": "Prawn Paste",
+   "desc": "Scooped fresh into the pot",
+   "badge": "chef",
+   "icon": null,
+   "sort": 22,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 48000,
+     "was": null,
+     "img": "img/m/ppaste.webp"
+    }
+   ]
+  },
+  {
+   "id": "scal",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Shellfish & paste",
+   "name": "Scallop",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 23,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 42000,
+     "was": null,
+     "img": "img/m/scal.webp"
+    }
+   ]
+  },
+  {
+   "id": "uscal",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Shellfish & paste",
+   "name": "US Scallop",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 24,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 58000,
+     "was": null,
+     "img": "img/m/uscal.webp"
+    }
+   ]
+  },
+  {
+   "id": "scalp",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Shellfish & paste",
+   "name": "Scallop Pack",
+   "desc": "Pieces per pack",
+   "badge": null,
+   "icon": null,
+   "sort": 25,
+   "available": true,
+   "variants": [
+    {
+     "code": "5",
+     "label": "5",
+     "price": 48000,
+     "was": null,
+     "img": "img/m/scalp-5.webp"
+    },
+    {
+     "code": "8",
+     "label": "8",
+     "price": 72000,
+     "was": null,
+     "img": "img/m/scalp-8.webp"
+    },
+    {
+     "code": "10",
+     "label": "10",
+     "price": 88000,
+     "was": null,
+     "img": "img/m/scalp-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "crab",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Crab Stick",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 26,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 32000,
+     "was": null,
+     "img": "img/m/crab-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 56000,
+     "was": null,
+     "img": "img/m/crab-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "chik",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Chikuwa",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 27,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 28000,
+     "was": null,
+     "img": "img/m/chik-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 48000,
+     "was": null,
+     "img": "img/m/chik-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "odeng",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Odeng",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 28,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 32000,
+     "was": null,
+     "img": "img/m/odeng.webp"
+    }
+   ]
+  },
+  {
+   "id": "fbar",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Fish Bar",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 29,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": "img/m/fbar.webp"
+    }
+   ]
+  },
+  {
+   "id": "maw",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Fish Maw",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 30,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 58000,
+     "was": null,
+     "img": "img/m/maw.webp"
+    }
+   ]
+  },
+  {
+   "id": "fct",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Fish Cheese Tofu",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 31,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 34000,
+     "was": null,
+     "img": "img/m/fct-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 60000,
+     "was": null,
+     "img": "img/m/fct-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "seatofu",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Seafood Tofu",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 32,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 32000,
+     "was": null,
+     "img": "img/m/seatofu-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 56000,
+     "was": null,
+     "img": "img/m/seatofu-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "seabean",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Seafood Beancurd Roll",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 33,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 32000,
+     "was": null,
+     "img": "img/m/seabean-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 56000,
+     "was": null,
+     "img": "img/m/seabean-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "tofusand",
+   "pos_code": null,
+   "cat": "seafood",
+   "sub": "Fish cake & tofu",
+   "name": "Tofu Sandwich",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 34,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 30000,
+     "was": null,
+     "img": "img/m/tofusand-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 52000,
+     "was": null,
+     "img": "img/m/tofusand-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "bball",
+   "pos_code": null,
+   "cat": "meatball",
+   "sub": null,
+   "name": "Beef Ball",
+   "desc": null,
+   "badge": "most",
+   "icon": "ball",
+   "sort": 35,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 32000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "fball",
+   "pos_code": null,
+   "cat": "meatball",
+   "sub": null,
+   "name": "Fish Ball",
+   "desc": null,
+   "badge": null,
+   "icon": "fball",
+   "sort": 36,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "cball",
+   "pos_code": null,
+   "cat": "meatball",
+   "sub": null,
+   "name": "Cheese Ball",
+   "desc": null,
+   "badge": null,
+   "icon": "cheese",
+   "sort": 37,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "bdump",
+   "pos_code": null,
+   "cat": "dumpling",
+   "sub": null,
+   "name": "Beef Dumpling",
+   "desc": null,
+   "badge": "most",
+   "icon": "dump",
+   "sort": 38,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 28000,
+     "was": null,
+     "img": null
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 48000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "cdump",
+   "pos_code": null,
+   "cat": "dumpling",
+   "sub": null,
+   "name": "Chicken Dumpling",
+   "desc": null,
+   "badge": null,
+   "icon": "dump",
+   "sort": 39,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 26000,
+     "was": null,
+     "img": null
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 44000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "fdump",
+   "pos_code": null,
+   "cat": "dumpling",
+   "sub": null,
+   "name": "Fish Dumpling",
+   "desc": null,
+   "badge": null,
+   "icon": "dump",
+   "sort": 40,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "vplat",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Vegetable Platter",
+   "desc": "Mixed greens, corn and roots",
+   "badge": "most",
+   "icon": null,
+   "sort": 41,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 48000,
+     "was": null,
+     "img": "img/m/vplat.webp"
+    }
+   ]
+  },
+  {
+   "id": "vmix",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Vegetable Mix",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 42,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 38000,
+     "was": null,
+     "img": "img/m/vmix.webp"
+    }
+   ]
+  },
+  {
+   "id": "wcab",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "White Cabbage",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 43,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 22000,
+     "was": null,
+     "img": "img/m/wcab-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 38000,
+     "was": null,
+     "img": "img/m/wcab-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "pakchoi",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Baby Pak Choi",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 44,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 24000,
+     "was": null,
+     "img": "img/m/pakchoi-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 42000,
+     "was": null,
+     "img": "img/m/pakchoi-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "romaine",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Romaine",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 45,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/romaine.webp"
+    }
+   ]
+  },
+  {
+   "id": "kailan",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Kailan",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 46,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 26000,
+     "was": null,
+     "img": "img/m/kailan.webp"
+    }
+   ]
+  },
+  {
+   "id": "cress",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Watercress",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 47,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 26000,
+     "was": null,
+     "img": "img/m/cress.webp"
+    }
+   ]
+  },
+  {
+   "id": "stem",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Stem Lettuce",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 48,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/stem.webp"
+    }
+   ]
+  },
+  {
+   "id": "horenso",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Horenso Spinach",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 49,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 26000,
+     "was": null,
+     "img": "img/m/horenso.webp"
+    }
+   ]
+  },
+  {
+   "id": "corn",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Sweet Corn",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 50,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 20000,
+     "was": null,
+     "img": "img/m/corn.webp"
+    }
+   ]
+  },
+  {
+   "id": "bcorn",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Baby Corn",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 51,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/bcorn.webp"
+    }
+   ]
+  },
+  {
+   "id": "edam",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Edamame",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 52,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/edam.webp"
+    }
+   ]
+  },
+  {
+   "id": "lotus",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Lotus Root",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 53,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/lotus.webp"
+    }
+   ]
+  },
+  {
+   "id": "yam",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Chinese Yam",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 54,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/yam.webp"
+    }
+   ]
+  },
+  {
+   "id": "potato",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "Potato Slice",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 55,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/potato.webp"
+    }
+   ]
+  },
+  {
+   "id": "radish",
+   "pos_code": null,
+   "cat": "veg",
+   "sub": null,
+   "name": "White Radish",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 56,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 20000,
+     "was": null,
+     "img": "img/m/radish.webp"
+    }
+   ]
+  },
+  {
+   "id": "mplat",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Mushroom Platter",
+   "desc": "Enoki, shiitake, oyster and more",
+   "badge": "chef",
+   "icon": null,
+   "sort": 57,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 58000,
+     "was": null,
+     "img": "img/m/mplat.webp"
+    }
+   ]
+  },
+  {
+   "id": "enoki",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Enoki",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 58,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 22000,
+     "was": null,
+     "img": "img/m/enoki-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 36000,
+     "was": null,
+     "img": "img/m/enoki-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "shiit",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Shiitake",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 59,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 28000,
+     "was": null,
+     "img": "img/m/shiit-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 46000,
+     "was": null,
+     "img": "img/m/shiit-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "shimeji",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Brown Shimeji",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 60,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 24000,
+     "was": null,
+     "img": "img/m/shimeji-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 40000,
+     "was": null,
+     "img": "img/m/shimeji-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "wear",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Wood Ear Mushroom",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 61,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 22000,
+     "was": null,
+     "img": "img/m/wear-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 38000,
+     "was": null,
+     "img": "img/m/wear-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "kingo",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "King Oyster",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 62,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": "img/m/kingo.webp"
+    }
+   ]
+  },
+  {
+   "id": "bamboo",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Bamboo Mushroom",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 63,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 34000,
+     "was": null,
+     "img": "img/m/bamboo.webp"
+    }
+   ]
+  },
+  {
+   "id": "morel",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Morel Mushroom",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 64,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 52000,
+     "was": null,
+     "img": "img/m/morel.webp"
+    }
+   ]
+  },
+  {
+   "id": "snowm",
+   "pos_code": null,
+   "cat": "mush",
+   "sub": null,
+   "name": "Snow Mushroom",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 65,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": "img/m/snowm.webp"
+    }
+   ]
+  },
+  {
+   "id": "ftofu",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Fresh Tofu",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 66,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 20000,
+     "was": null,
+     "img": "img/m/ftofu-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 34000,
+     "was": null,
+     "img": "img/m/ftofu-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "frozen",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Frozen Tofu",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 67,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 20000,
+     "was": null,
+     "img": "img/m/frozen-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 34000,
+     "was": null,
+     "img": "img/m/frozen-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "tpong",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Tofu Pong",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 68,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 26000,
+     "was": null,
+     "img": "img/m/tpong-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 44000,
+     "was": null,
+     "img": "img/m/tpong-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "bcroll",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Beancurd Roll",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 69,
+   "available": true,
+   "variants": [
+    {
+     "code": "R",
+     "label": "Regular",
+     "price": 24000,
+     "was": null,
+     "img": "img/m/bcroll-r.webp"
+    },
+    {
+     "code": "L",
+     "label": "Large",
+     "price": 42000,
+     "was": null,
+     "img": "img/m/bcroll-l.webp"
+    }
+   ]
+  },
+  {
+   "id": "fbcroll",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Fried Beancurd Roll",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 70,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/fbcroll.webp"
+    }
+   ]
+  },
+  {
+   "id": "stofu",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Skin Tofu",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 71,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 26000,
+     "was": null,
+     "img": "img/m/stofu.webp"
+    }
+   ]
+  },
+  {
+   "id": "dougan",
+   "pos_code": null,
+   "cat": "tofu",
+   "sub": null,
+   "name": "Dougan",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 72,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/dougan.webp"
+    }
+   ]
+  },
+  {
+   "id": "efr",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Egg Fried Rice",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 73,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/efr.webp"
+    }
+   ]
+  },
+  {
+   "id": "efrk",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Egg Fried Rice Komplit",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 74,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 38000,
+     "was": null,
+     "img": "img/m/efrk.webp"
+    }
+   ]
+  },
+  {
+   "id": "frice",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Fried Rice",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 75,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 32000,
+     "was": null,
+     "img": "img/m/frice.webp"
+    }
+   ]
+  },
+  {
+   "id": "mfrice",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Ma La Fried Rice",
+   "desc": null,
+   "badge": "chef",
+   "icon": null,
+   "sort": 76,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 34000,
+     "was": null,
+     "img": "img/m/mfrice.webp"
+    }
+   ]
+  },
+  {
+   "id": "enood",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Egg Noodle",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 77,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 18000,
+     "was": null,
+     "img": "img/m/enood.webp"
+    }
+   ]
+  },
+  {
+   "id": "udon",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Udon",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 78,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/udon.webp"
+    }
+   ]
+  },
+  {
+   "id": "soun",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Glass Noodle (Soun)",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 79,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 18000,
+     "was": null,
+     "img": "img/m/soun.webp"
+    }
+   ]
+  },
+  {
+   "id": "shira",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Shirataki",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 80,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/shira.webp"
+    }
+   ]
+  },
+  {
+   "id": "mieubi",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Rice & noodles",
+   "name": "Mie Ubi",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 81,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/mieubi.webp"
+    }
+   ]
+  },
+  {
+   "id": "dhn",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Dry hotpot noodle",
+   "name": "Dry Hotpot Noodle",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 82,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 42000,
+     "was": null,
+     "img": "img/m/dhn.webp"
+    }
+   ]
+  },
+  {
+   "id": "dhmn",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Dry hotpot noodle",
+   "name": "Dry Hotpot Mala Noodle",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 83,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 44000,
+     "was": null,
+     "img": "img/m/dhmn.webp"
+    }
+   ]
+  },
+  {
+   "id": "jnp",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Dry hotpot noodle",
+   "name": "Jumbo Noodle Party",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 84,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 98000,
+     "was": null,
+     "img": "img/m/jnp.webp"
+    }
+   ]
+  },
+  {
+   "id": "jmnp",
+   "pos_code": null,
+   "cat": "carbs",
+   "sub": "Dry hotpot noodle",
+   "name": "Jumbo Mala Noodle Party",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 85,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 102000,
+     "was": null,
+     "img": "img/m/jmnp.webp"
+    }
+   ]
+  },
+  {
+   "id": "fries",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "French Fries",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 86,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 32000,
+     "was": null,
+     "img": "img/m/fries.webp"
+    }
+   ]
+  },
+  {
+   "id": "fchick",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Fried Chicken",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 87,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 42000,
+     "was": null,
+     "img": "img/m/fchick.webp"
+    }
+   ]
+  },
+  {
+   "id": "mchick",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Ma La Chicken",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 88,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 46000,
+     "was": null,
+     "img": "img/m/mchick.webp"
+    }
+   ]
+  },
+  {
+   "id": "mantao",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Fried Mantao",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 89,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 28000,
+     "was": null,
+     "img": "img/m/mantao.webp"
+    }
+   ]
+  },
+  {
+   "id": "edams",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Edamame",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 90,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/edams.webp"
+    }
+   ]
+  },
+  {
+   "id": "prstick",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Prawn Stick",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 91,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 38000,
+     "was": null,
+     "img": "img/m/prstick.webp"
+    }
+   ]
+  },
+  {
+   "id": "cptskin",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Chicken & Prawn Tofu Skin",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 92,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 38000,
+     "was": null,
+     "img": "img/m/cptskin.webp"
+    }
+   ]
+  },
+  {
+   "id": "tempe",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Tofu Skin Tempe",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 93,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 32000,
+     "was": null,
+     "img": "img/m/tempe.webp"
+    }
+   ]
+  },
+  {
+   "id": "flunch",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Fried Beef Luncheon",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 94,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 36000,
+     "was": null,
+     "img": "img/m/flunch.webp"
+    }
+   ]
+  },
+  {
+   "id": "flunchs",
+   "pos_code": null,
+   "cat": "snack",
+   "sub": null,
+   "name": "Fried Beef Luncheon with Sambal",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 95,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 38000,
+     "was": null,
+     "img": "img/m/flunchs.webp"
+    }
+   ]
+  },
+  {
+   "id": "vpud",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Vanilla Pudding",
+   "desc": null,
+   "badge": "most",
+   "icon": null,
+   "sort": 96,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/vpud.webp"
+    }
+   ]
+  },
+  {
+   "id": "ccpud",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Choco Caramel Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 97,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/ccpud.webp"
+    }
+   ]
+  },
+  {
+   "id": "cofpud",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Coffee Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 98,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/cofpud.webp"
+    }
+   ]
+  },
+  {
+   "id": "peach",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Peach Gum Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 99,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 26000,
+     "was": null,
+     "img": "img/m/peach.webp"
+    }
+   ]
+  },
+  {
+   "id": "grassj",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Grass Jelly Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 100,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 24000,
+     "was": null,
+     "img": "img/m/grassj.webp"
+    }
+   ]
+  },
+  {
+   "id": "eggpud",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Egg Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 101,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/eggpud.webp"
+    }
+   ]
+  },
+  {
+   "id": "soypud",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Soy Pudding",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 102,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 22000,
+     "was": null,
+     "img": "img/m/soypud.webp"
+    }
+   ]
+  },
+  {
+   "id": "lava",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Choco Lava",
+   "desc": null,
+   "badge": "chef",
+   "icon": null,
+   "sort": 103,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 30000,
+     "was": null,
+     "img": "img/m/lava.webp"
+    }
+   ]
+  },
+  {
+   "id": "etart",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Egg Tart",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 104,
+   "available": true,
+   "variants": [
+    {
+     "code": "1 pc",
+     "label": "1 pc",
+     "price": 14000,
+     "was": null,
+     "img": "img/m/etart-1pc.webp"
+    },
+    {
+     "code": "Set",
+     "label": "Set",
+     "price": 26000,
+     "was": null,
+     "img": "img/m/etart-set.webp"
+    }
+   ]
+  },
+  {
+   "id": "apem",
+   "pos_code": null,
+   "cat": "dessert",
+   "sub": null,
+   "name": "Apem",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 105,
+   "available": true,
+   "variants": [
+    {
+     "code": "1 pc",
+     "label": "1 pc",
+     "price": 12000,
+     "was": null,
+     "img": "img/m/apem-1pc.webp"
+    },
+    {
+     "code": "Set",
+     "label": "Set",
+     "price": 28000,
+     "was": null,
+     "img": "img/m/apem-set.webp"
+    }
+   ]
+  },
+  {
+   "id": "sprite",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Sprite",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 106,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 12000,
+     "was": null,
+     "img": "img/m/sprite.webp"
+    }
+   ]
+  },
+  {
+   "id": "spritez",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Sprite Zero",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 107,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 12000,
+     "was": null,
+     "img": "img/m/spritez.webp"
+    }
+   ]
+  },
+  {
+   "id": "coke",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Coca-Cola",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 108,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 12000,
+     "was": null,
+     "img": "img/m/coke.webp"
+    }
+   ]
+  },
+  {
+   "id": "cokez",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Coca-Cola Zero",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 109,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 12000,
+     "was": null,
+     "img": "img/m/cokez.webp"
+    }
+   ]
+  },
+  {
+   "id": "jdb",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Jia Duo Bao",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 110,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 14000,
+     "was": null,
+     "img": "img/m/jdb.webp"
+    }
+   ]
+  },
+  {
+   "id": "badak",
+   "pos_code": null,
+   "cat": "drinks",
+   "sub": null,
+   "name": "Badak",
+   "desc": null,
+   "badge": null,
+   "icon": null,
+   "sort": 111,
+   "available": true,
+   "variants": [
+    {
+     "code": "one",
+     "label": null,
+     "price": 14000,
+     "was": null,
+     "img": "img/m/badak.webp"
+    }
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "b-duo",
+   "sort": 1,
+   "name": {
+    "en": "Starter pot for 2",
+    "id": "Paket Pemula untuk 2",
+    "zh": "双人入门套餐"
+   },
+   "price": 168000,
+   "available": true,
+   "contains": [
+    {
+     "item": "ushort",
+     "variant": "L",
+     "qty": 1
+    },
+    {
+     "item": "vplat",
+     "variant": "one",
+     "qty": 1
+    },
+    {
+     "item": "tpong",
+     "variant": "R",
+     "qty": 1
+    },
+    {
+     "item": "udon",
+     "variant": "one",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "b-sea",
+   "sort": 2,
+   "name": {
+    "en": "Seafood lover",
+    "id": "Pecinta Seafood",
+    "zh": "海鲜爱好者"
+   },
+   "price": 129000,
+   "available": true,
+   "contains": [
+    {
+     "item": "basha",
+     "variant": "R",
+     "qty": 1
+    },
+    {
+     "item": "ppaste",
+     "variant": "one",
+     "qty": 1
+    },
+    {
+     "item": "fct",
+     "variant": "R",
+     "qty": 1
+    },
+    {
+     "item": "enoki",
+     "variant": "R",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "b-fam",
+   "sort": 3,
+   "name": {
+    "en": "Happy Package for 4",
+    "id": "Paket Bahagia untuk 4",
+    "zh": "四人欢聚套餐"
+   },
+   "price": 379000,
+   "available": true,
+   "contains": [
+    {
+     "item": "wag",
+     "variant": "R",
+     "qty": 1
+    },
+    {
+     "item": "ushort",
+     "variant": "L",
+     "qty": 1
+    },
+    {
+     "item": "miya",
+     "variant": "R",
+     "qty": 1
+    },
+    {
+     "item": "vplat",
+     "variant": "one",
+     "qty": 1
+    },
+    {
+     "item": "mplat",
+     "variant": "one",
+     "qty": 1
+    },
+    {
+     "item": "efr",
+     "variant": "one",
+     "qty": 1
+    },
+    {
+     "item": "tpong",
+     "variant": "L",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}
